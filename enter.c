@@ -345,6 +345,9 @@ int mutt_enter_string (unsigned char *buf, size_t buflen, int y, int x,
 	    }
 	  }
 	  break;
+	case OP_EDITOR_CANCEL:
+	  buf[0] = 0;
+	  return (0);
 	default:
 	  BEEP ();
       }
