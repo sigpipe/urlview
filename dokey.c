@@ -46,6 +46,8 @@ int km_dokey (int n)
       return OP_EDITOR_KILL_LINE;
     case '\013':
       return OP_EDITOR_KILL_EOL;
+    case '\030':
+      return OP_EDITOR_CANCEL;
     case '\027':
       return OP_EDITOR_KILL_WORD;
     case '\007':
