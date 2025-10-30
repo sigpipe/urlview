@@ -1,7 +1,7 @@
 0.2 => 0.3
 ==========
 
-- urls can now be edited before being launced
+- urls can now be edited before being launched
 
 - check for snprintf and use supplied if not present
 
